@@ -1,0 +1,12 @@
+# services/image_search – Python dependencies
+torch==2.6.0
+git+https://github.com/openai/CLIP.git
+transformers==4.49.0
+faiss-cpu==1.10.0
+Pillow==11.1.0
+numpy==2.1.3
+pymongo==4.11.1
+tqdm==4.67.1
+pydantic-settings==2.8.1
+python-dotenv==1.0.1
+h5py==3.13.0

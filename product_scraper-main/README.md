@@ -1,0 +1,35 @@
+# product_scraper
+scrape products from web 
+
+Packages used:
+Package            Version
+------------------ -----------
+annotated-types    0.7.0
+anyio              4.8.0
+beautifulsoup4     4.13.3
+bson               0.5.10
+certifi            2025.1.31
+charset-normalizer 3.4.1
+distro             1.9.0
+dnspython          2.7.0
+greenlet           3.1.1
+groq               0.18.0
+h11                0.14.0
+httpcore           1.0.7
+httpx              0.28.1
+idna               3.10
+lxml               5.3.1
+pip                25.0.1
+playwright         1.50.0
+pydantic           2.10.6
+pydantic_core      2.27.2
+pyee               12.1.1
+pymongo            4.11.1
+python-dateutil    2.9.0.post0
+python-dotenv      1.0.1
+requests           2.32.3
+six                1.17.0
+sniffio            1.3.1
+soupsieve          2.6
+typing_extensions  4.12.2
+urllib3            2.3.0

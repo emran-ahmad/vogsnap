@@ -1,0 +1,69 @@
+# ── Python ────────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.so
+
+# ── Virtual environments ──────────────────────────────────────────────────────
+.venv/
+venv/
+env/
+.env/
+
+# ── Environment / secrets ─────────────────────────────────────────────────────
+.env
+*.env
+!.env.example
+
+# ── Firebase service-account key ─────────────────────────────────────────────
+*firebase-adminsdk*.json
+
+# ── FAISS / ML artefacts ──────────────────────────────────────────────────────
+*.index
+*.npy
+*.h5
+data/*.json
+# keep the data/ directory itself
+!data/.gitkeep
+
+# ── Images (large binary assets — use S3 / CDN in production) ────────────────
+images/
+static/images/
+*.h5
+
+# ── Node / Expo ───────────────────────────────────────────────────────────────
+node_modules/
+.expo/
+dist/
+web-build/
+*.tsbuildinfo
+
+# ── Docker ────────────────────────────────────────────────────────────────────
+.docker/
+
+# ── macOS ────────────────────────────────────────────────────────────────────
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# ── IDE ───────────────────────────────────────────────────────────────────────
+.vscode/settings.json
+.idea/
+
+# ── Logs ─────────────────────────────────────────────────────────────────────
+*.log
+logs/
+
+# ── Scraper working directories ───────────────────────────────────────────────
+apps/scraper/scraped_data/
+apps/scraper/processed/
+apps/scraper/invalid/

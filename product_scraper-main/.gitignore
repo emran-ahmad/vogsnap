@@ -1,0 +1,17 @@
+brands_products_urls/
+clean_data/
+product_html/
+products_json/
+sitemaps/
+venv/
+.env
+groq_feed/
+debug_raw/
+processed_json/
+embeddings/
+failed_indexing/
+embedding_process.log
+downloaded_images/
+brands_sitemaps/
+logs/
+invalid_format/

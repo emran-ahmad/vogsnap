@@ -1,0 +1,3 @@
+# This file keeps the data/ directory tracked by git.
+# Actual FAISS index, embeddings and product-ID files are .gitignore'd.
+# Run `make build-index` to generate them.

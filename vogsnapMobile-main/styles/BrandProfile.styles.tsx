@@ -1,0 +1,45 @@
+import { StyleSheet } from 'react-native';
+
+export const styles = StyleSheet.create({
+  container: { flex: 1, backgroundColor: '#121212', paddingHorizontal: 16, paddingTop: 80},
+  header: { flexDirection: 'row', alignItems: 'center', marginBottom: 24 },
+  avatar: { width: 70, height: 70, borderRadius: 35, backgroundColor: '#2c2c2c', justifyContent: 'center', alignItems: 'center' },
+  avatarLetter: { color: 'white', fontSize: 32, fontWeight: 'bold' },
+  profileInfo: { flex: 1, marginLeft: 12 },
+  nameRow: { flexDirection: 'row', alignItems: 'center' },
+  brandName: { fontSize: 20, fontWeight: 'bold', color: 'white' },
+  verifiedIcon: { marginLeft: 6 },
+  website: { color: '#aaa', fontSize: 12, marginTop: 4, textDecorationLine: 'underline' },
+  followersLabel: { fontSize: 12, color: 'white', marginTop: 8 },
+  followersCount: { fontSize: 16, fontWeight: 'bold', color: 'white' },
+  storeButton: { alignItems: 'center' },
+  storeText: { color: 'white', fontSize: 12, marginTop: 4 },
+  productList: { paddingBottom: 100 },
+  productCard: { backgroundColor: '#1e1e1e', borderRadius: 12, overflow: 'hidden', margin: 8, flex: 1, maxWidth: '48%' },
+  productImagePlaceholder: { width: '100%', height: 140, backgroundColor: '#2c2c2c' },
+  productInfo: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', padding: 12 },
+  productName: { color: 'white', fontSize: 14, fontWeight: 'bold' },
+  productImage: {
+    width: '100%',
+    height: 150,
+    borderTopLeftRadius: 8,
+    borderTopRightRadius: 8,
+    backgroundColor: '#f0f0f0',
+  },
+  backButton: {
+    position: "absolute",
+    top: 50,
+    left: 10,
+    zIndex: 10,
+    backgroundColor: "#333",
+    borderRadius: 16,
+    height: 32,
+    width: 32,
+    alignItems: "center",
+    justifyContent: "center",
+  },
+  followButton: {
+    marginLeft: 10,
+  },
+  
+});
